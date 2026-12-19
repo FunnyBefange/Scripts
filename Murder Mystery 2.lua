@@ -119,7 +119,7 @@ end
 workspace.DescendantAdded:Connect(function(m)
     if m:IsA("Model") and m.Name == "CoinContainer" then
         map = m
-        bag = LP:WaitForChild("PlayerGui"):WaitForChild("MainGUI"):WaitForChild("Game"):WaitForChild("CoinBags"):WaitForChild("Container"):WaitForChild("Candy"):WaitForChild("CurrencyFrame"):WaitForChild("Icon"):WaitForChild("Coins")
+        bag = LP:WaitForChild("PlayerGui"):WaitForChild("MainGUI"):WaitForChild("Game"):WaitForChild("CoinBags"):WaitForChild("Container"):WaitForChild("SnowToken"):WaitForChild("CurrencyFrame"):WaitForChild("Icon"):WaitForChild("Coins")
     end
 end)
 
